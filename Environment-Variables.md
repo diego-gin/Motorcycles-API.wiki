@@ -1,5 +1,3 @@
-# Environment Variables
-
 The application uses environment variables to keep database credentials and administrator credentials outside the source code.
 
 ## Required Variables
